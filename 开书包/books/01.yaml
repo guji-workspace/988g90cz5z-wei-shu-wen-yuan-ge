@@ -1,0 +1,11 @@
+# 《魏書》文淵閣本第 1 册：Commons 文淵閣四庫全書 0261冊.djvu 第 6–57 页，一页拆四个半叶，共 206 页。
+id: "01"
+title: 魏書 第1册
+raw_dir: data_full/01
+raw_pattern: "{page}.png"
+cv_version: "0.10.31"
+dev_set: [1, 2, 3, 4, 12, 30]
+notes: "开书体检（2026-12-04）初稿；先行册待定。"
+params:
+  row_segment:
+    layout_prior: corpus/daizhige/layout_slots.jsonl
