@@ -1,0 +1,11 @@
+# 《魏書》文淵閣本第 9 册：Commons 文淵閣四庫全書 0261冊.djvu 第 435–495 页，一页拆四个半叶，共 240 页。
+id: "09"
+title: 魏書 第9册
+raw_dir: data_full/09
+raw_pattern: "{page}.png"
+cv_version: "0.10.31"
+dev_set: [34, 69, 103, 137, 171, 206]
+notes: "开书体检（2026-12-04）初稿；先行册待定。"
+params:
+  row_segment:
+    layout_prior: corpus/daizhige/layout_slots.jsonl

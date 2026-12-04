@@ -1,0 +1,11 @@
+# 《魏書》文淵閣本第 31 册：Commons 文淵閣四庫全書 0262冊.djvu 第 850–898 页，一页拆四个半叶，共 191 页。
+id: "31"
+title: 魏書 第31册
+raw_dir: data_full/31
+raw_pattern: "{page}.png"
+cv_version: "0.10.31"
+dev_set: [27, 55, 82, 109, 136, 164]
+notes: "开书体检（2026-12-04）初稿；先行册待定。"
+params:
+  row_segment:
+    layout_prior: corpus/daizhige/layout_slots.jsonl
