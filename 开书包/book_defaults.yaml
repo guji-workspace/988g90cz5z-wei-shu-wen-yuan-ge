@@ -31,8 +31,6 @@ params:
     coord_legacy_line_guard: true
     coord_ref_hint: true
     coord_circle_ext: true
-  cell_shrink:
-    inner_frame_cross_stop: true
   char_decide:
     symbol_shape: "○"
   row_segment:
