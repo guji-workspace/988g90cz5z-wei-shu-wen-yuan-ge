@@ -5,7 +5,7 @@ title: 魏書（欽定四庫全書文淵閣本）
 ws_repo: guji-workspace/988g90cz5z-wei-shu-wen-yuan-ge
 project: （待填）
 goal: v0.1
-vols: {total: 31, registered: "", pages: 1790}   # 页数为 djvu 页；R2 登记未做
+vols: {total: 31, registered: "", pages: 1790, pilot: "01,16"}   # 页数为 djvu 页；R2 登记未做
 source:
   root: commons            # commons | ia | 其他；云会话连 Commons 429 时见 guji-agent 的 1-新书启动/常见坑
   files: []
