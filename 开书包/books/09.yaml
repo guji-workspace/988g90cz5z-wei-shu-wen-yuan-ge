@@ -6,6 +6,9 @@ raw_pattern: "{page}.png"
 cv_version: "0.10.31"
 dev_set: [34, 69, 103, 137, 171, 206]
 notes: "开书体检（2026-12-04）初稿；先行册待定。"
+# 无整理本对应半叶的单页（校官名页、卷首题名页等），同汉书册1 p1 写 cover
+page_kinds:
+  cover: [93, 182]
 params:
   row_segment:
     layout_prior: corpus/daizhige/layout_slots.jsonl
