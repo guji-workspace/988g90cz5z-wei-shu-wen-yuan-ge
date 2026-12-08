@@ -1,6 +1,7 @@
 id: 988g90cz5z
 # 字形库：文渊阁整套共用一个 group（用户 11-26 定）；借组库 glyphlib-wyg-v1，不写 pin、不写 scope（同汉书 11-28 GM2 口径）。
 glyph_lib:
+  auto_backfill: false
   text_check: report
   borrow:
     - {from: glyphlib-wyg-v1}
